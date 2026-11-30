@@ -43,7 +43,7 @@ For more details about my academic background, please see my [**CV**](../assets/
 
 # 🔥 News
 
-- *2026.10*: &nbsp;🚀 Released [OpenRUA](https://arxiv.org/abs/2610.02459): off-the-shelf coding agents serve as zero-shot visuomotor policies through terminal access to ROS 2.
+- *2026.10*: &nbsp;🚀 Released [OpenRUA](https://openrua.sh/): off-the-shelf coding agents serve as zero-shot visuomotor policies through terminal access to ROS 2.
 - *2026.09*: &nbsp;🎉 [TerminalWorld](https://arxiv.org/abs/2605.22535), a benchmark of real-world terminal tasks reverse-engineered from in-the-wild terminal recordings, was accepted to **NeurIPS 2026**.
 - *2026.08*: &nbsp;🤗 The [TerminalWorld dataset](https://huggingface.co/datasets/EuniAI/TerminalWorld) exceeded **20k downloads** on Hugging Face!
 - *2026.06*: &nbsp;🎙️ TerminalWorld was featured on [Last Week in AI](https://lastweekin.ai/p/lwiai-podcast-246-gemini-35-omni) (ep. #246), a newsletter and podcast with 181k+ listeners.
@@ -98,7 +98,7 @@ Wenhan Wang, Chenyuan Yang, Zhijie Wang, Yuheng Huang, [**Zhaoyang Chu**](https:
 **OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies**.<br>
 [**Zhaoyang Chu**](https://zhaoyang-chu.github.io/), Earl T. Barr, Claire Le Goues, Peter O'Hearn, Mark Harman, Federica Sarro, He Ye†.<br>
 Preprint.<br>
-<a href="https://arxiv.org/abs/2610.02459"><img src="https://img.shields.io/badge/arXiv-2610.02459-A42C25?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv" style="vertical-align:middle;height:24px!important;width:auto"></a> <a href="https://github.com/terminalworld/OpenRUA"><img src="https://img.shields.io/github/stars/terminalworld/OpenRUA?style=for-the-badge&logo=github&label=GitHub&color=black" alt="GitHub" style="vertical-align:middle;height:24px!important;width:auto"></a> <a href="https://scholar.google.com/citations?user=HYu3DyEAAAAJ"><img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=googlescholar&logoColor=white&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FZhaoyang-Chu%2FZhaoyang-Chu.github.io%40google-scholar-stats%2Fgs_data.json&query=%24.publications%5B%27HYu3DyEAAAAJ%3AhqOjcs7Dif8C%27%5D.num_citations&label=Citations&color=4285F4" alt="Citations" style="vertical-align:middle;height:24px!important;width:auto"></a>
+<a href="https://arxiv.org/abs/2610.02459"><img src="https://img.shields.io/badge/arXiv-2610.02459-A42C25?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv" style="vertical-align:middle;height:24px!important;width:auto"></a> <a href="https://github.com/terminalworld/OpenRUA"><img src="https://img.shields.io/github/stars/terminalworld/OpenRUA?style=for-the-badge&logo=github&label=GitHub&color=black" alt="GitHub" style="vertical-align:middle;height:24px!important;width:auto"></a> <a href="https://openrua.sh/"><img src="https://img.shields.io/website?url=https://openrua.sh/&up_message=openrua.sh&up_color=blue&down_message=openrua.sh&down_color=blue&style=for-the-badge" alt="Website" style="vertical-align:middle;height:24px!important;width:auto"></a> <a href="https://scholar.google.com/citations?user=HYu3DyEAAAAJ"><img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=googlescholar&logoColor=white&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FZhaoyang-Chu%2FZhaoyang-Chu.github.io%40google-scholar-stats%2Fgs_data.json&query=%24.publications%5B%27HYu3DyEAAAAJ%3AhqOjcs7Dif8C%27%5D.num_citations&label=Citations&color=4285F4" alt="Citations" style="vertical-align:middle;height:24px!important;width:auto"></a>
 
 </div>
 </div>
