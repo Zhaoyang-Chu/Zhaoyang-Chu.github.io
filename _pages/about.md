@@ -43,6 +43,7 @@ For more details about my academic background, please see my [**CV**](../assets/
 
 # 🔥 News
 
+- *2026.12*: &nbsp;🎉 [OpenRUA](https://openrua.sh/), where off-the-shelf coding agents serve as zero-shot visuomotor policies through native ROS 2, was accepted to **ICLR 2027** ([OpenReview](https://openreview.net/forum?id=734ct7UEaP)).
 - *2026.12*: &nbsp;🚀 Released [TerminalWorld Multimodal](https://terminalworld.ai/multimodal): evaluating multimodal agents through rendered terminal screens, keystrokes, and mouse input across 365 TUI tasks.
 - *2026.10*: &nbsp;🚀 Released [OpenRUA](https://openrua.sh/): off-the-shelf coding agents serve as zero-shot visuomotor policies through terminal access to ROS 2.
 - *2026.09*: &nbsp;🎉 [TerminalWorld](https://arxiv.org/abs/2605.22535), a benchmark of real-world terminal tasks reverse-engineered from in-the-wild terminal recordings, was accepted to **NeurIPS 2026**.
@@ -81,6 +82,18 @@ Wenhan Wang, Chenyuan Yang, Zhijie Wang, Yuheng Huang, [**Zhaoyang Chu**](https:
 
 \* indicates equal contribution. † indicates the corresponding author.
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/OpenRUA.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies**.<br>
+[**Zhaoyang Chu**](https://zhaoyang-chu.github.io/), Earl T. Barr, Claire Le Goues, Peter O'Hearn, Mark Harman, Federica Sarro, He Ye†.<br>
+[**ICLR 2027**](https://iclr.cc/Conferences/2027). *The 15th International Conference on Learning Representations*.<br>
+<a href="https://arxiv.org/abs/2610.02459"><img src="https://img.shields.io/badge/arXiv-2610.02459-A42C25?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv" style="vertical-align:middle;height:24px!important;width:auto"></a> <a href="https://github.com/terminalworld/OpenRUA"><img src="https://img.shields.io/github/stars/terminalworld/OpenRUA?style=for-the-badge&logo=github&label=GitHub&color=black" alt="GitHub" style="vertical-align:middle;height:24px!important;width:auto"></a> <a href="https://openrua.sh/"><img src="https://img.shields.io/website?url=https://openrua.sh/&up_message=openrua.sh&up_color=blue&down_message=openrua.sh&down_color=blue&style=for-the-badge" alt="Website" style="vertical-align:middle;height:24px!important;width:auto"></a> <a href="https://scholar.google.com/citations?user=HYu3DyEAAAAJ"><img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=googlescholar&logoColor=white&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FZhaoyang-Chu%2FZhaoyang-Chu.github.io%40google-scholar-stats%2Fgs_data.json&query=%24.publications%5B%27HYu3DyEAAAAJ%3AhqOjcs7Dif8C%27%5D.num_citations&label=Citations&color=4285F4" alt="Citations" style="vertical-align:middle;height:24px!important;width:auto"></a>
+
+</div>
+</div>
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/TerminalWorld.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -100,18 +113,6 @@ Wenhan Wang, Chenyuan Yang, Zhijie Wang, Yuheng Huang, [**Zhaoyang Chu**](https:
 [**Zhaoyang Chu**](https://zhaoyang-chu.github.io/)\*, Tianyi Zhao\*, Shuaiting Li\*, Peter O'Hearn, Mark Harman, Earl T. Barr, Federica Sarro, He Ye†.<br>
 Preprint.<br>
 <a href="https://arxiv.org/abs/2612.00173"><img src="https://img.shields.io/badge/arXiv-2612.00173-A42C25?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv" style="vertical-align:middle;height:24px!important;width:auto"></a> <a href="https://github.com/terminalworld/TerminalWorld-Multimodal"><img src="https://img.shields.io/github/stars/terminalworld/TerminalWorld-Multimodal?style=for-the-badge&logo=github&label=GitHub&color=black" alt="GitHub" style="vertical-align:middle;height:24px!important;width:auto"></a> <a href="https://huggingface.co/datasets/terminalworld/TerminalWorld-Multimodal"><img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=huggingface&logoColor=FFD21E&url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2Fterminalworld%2FTerminalWorld-Multimodal%3Fexpand%3DdownloadsAllTime&query=%24.downloadsAllTime&label=HuggingFace&color=FFD21E" alt="HuggingFace" style="vertical-align:middle;height:24px!important;width:auto"></a> <a href="https://terminalworld.ai/multimodal"><img src="https://img.shields.io/website?url=https%3A%2F%2Fterminalworld.ai%2Fmultimodal&up_message=terminalworld.ai%2Fmultimodal&up_color=blue&down_message=terminalworld.ai%2Fmultimodal&down_color=blue&style=for-the-badge" alt="Website" style="vertical-align:middle;height:24px!important;width:auto"></a>
-
-</div>
-</div>
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/OpenRUA.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies**.<br>
-[**Zhaoyang Chu**](https://zhaoyang-chu.github.io/), Earl T. Barr, Claire Le Goues, Peter O'Hearn, Mark Harman, Federica Sarro, He Ye†.<br>
-Preprint.<br>
-<a href="https://arxiv.org/abs/2610.02459"><img src="https://img.shields.io/badge/arXiv-2610.02459-A42C25?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv" style="vertical-align:middle;height:24px!important;width:auto"></a> <a href="https://github.com/terminalworld/OpenRUA"><img src="https://img.shields.io/github/stars/terminalworld/OpenRUA?style=for-the-badge&logo=github&label=GitHub&color=black" alt="GitHub" style="vertical-align:middle;height:24px!important;width:auto"></a> <a href="https://openrua.sh/"><img src="https://img.shields.io/website?url=https://openrua.sh/&up_message=openrua.sh&up_color=blue&down_message=openrua.sh&down_color=blue&style=for-the-badge" alt="Website" style="vertical-align:middle;height:24px!important;width:auto"></a> <a href="https://scholar.google.com/citations?user=HYu3DyEAAAAJ"><img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=googlescholar&logoColor=white&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FZhaoyang-Chu%2FZhaoyang-Chu.github.io%40google-scholar-stats%2Fgs_data.json&query=%24.publications%5B%27HYu3DyEAAAAJ%3AhqOjcs7Dif8C%27%5D.num_citations&label=Citations&color=4285F4" alt="Citations" style="vertical-align:middle;height:24px!important;width:auto"></a>
 
 </div>
 </div>
