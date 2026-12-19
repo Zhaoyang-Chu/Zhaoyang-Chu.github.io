@@ -25,8 +25,8 @@ My academic journey has also been enriched by collaborations with [**Prof. Lingm
 I am also a co-founder of [**EuniAI**](https://euni.ai/), where we are building [**Prometheus**](https://github.com/EuniAI/Prometheus) — an open-source AI agent designed to push the boundaries of automated software development.
 -->
 
-> My research interests lie at the intersection of software engineering and artificial intelligence, with an emphasis on **coding agents**: how to build, evaluate, and make them reliable on real-world tasks.
-I have published 10+ papers <a href="https://scholar.google.com/citations?user=HYu3DyEAAAAJ"><img src="https://img.shields.io/endpoint?url={{ url }}&logo=googlescholar&logoColor=white&style=for-the-badge&color=4285F4" alt="Citations" style="vertical-align:middle;height:24px!important;width:auto"></a> at top-tier international SE and AI conferences such as ICSE, FSE, ISSTA, ACL, EMNLP, ICML, and NAACL.
+> My research pushes **coding agents** toward generalist agents that solve real-world digital and physical tasks.
+I have published 10+ papers <a href="https://scholar.google.com/citations?user=HYu3DyEAAAAJ"><img src="https://img.shields.io/endpoint?url={{ url }}&logo=googlescholar&logoColor=white&style=for-the-badge&color=4285F4" alt="Citations" style="vertical-align:middle;height:24px!important;width:auto"></a> at top-tier international AI and SE conferences such as NeurIPS, ICLR, ICML, ACL, EMNLP, ICSE, FSE, and ISSTA.
 For more details about my academic background, please see my [**CV**](../assets/ZhaoyangChu_CV.pdf).
 
 🤝 **Let’s Connect**: I am always eager to connect and collaborate, whether you share my interests or bring a different perspective from another field. If you’d like to discuss research, exchange ideas, or just say hi, feel free to reach out at [zhaoyang.chu.25@ucl.ac.uk](mailto:zhaoyang.chu.25@ucl.ac.uk), [zychu418@gmail.com](mailto:zychu418@gmail.com).
@@ -44,6 +44,8 @@ For more details about my academic background, please see my [**CV**](../assets/
 # 🔥 News
 
 - *2026.12*: &nbsp;🎉 [OpenRUA](https://openrua.sh/), where off-the-shelf coding agents serve as zero-shot visuomotor policies through native ROS 2, was accepted to **ICLR 2027** ([OpenReview](https://openreview.net/forum?id=734ct7UEaP)).
+- *2026.12*: &nbsp;🎉 [FixAudit](https://arxiv.org/abs/2604.05560), an iterative test-and-repair framework for competitive code generation, was accepted to **ICSE 2027**.
+- *2026.12*: &nbsp;🤗 The [TerminalWorld dataset](https://huggingface.co/datasets/terminalworld/TerminalWorld) exceeded **50k downloads** on Hugging Face!
 - *2026.12*: &nbsp;🚀 Released [TerminalWorld Multimodal](https://terminalworld.ai/multimodal): evaluating multimodal agents through rendered terminal screens, keystrokes, and mouse input across 365 TUI tasks.
 - *2026.10*: &nbsp;🚀 Released [OpenRUA](https://openrua.sh/): off-the-shelf coding agents serve as zero-shot visuomotor policies through terminal access to ROS 2.
 - *2026.09*: &nbsp;🎉 [TerminalWorld](https://arxiv.org/abs/2605.22535), a benchmark of real-world terminal tasks reverse-engineered from in-the-wild terminal recordings, was accepted to **NeurIPS 2026**.
@@ -143,12 +145,12 @@ Preprint.<br>
 
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/FixAudit.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICSE 2027</div><img src='images/FixAudit.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**An Iterative Test-and-Repair Framework for Competitive Code Generation**.<br>
+**FixAudit: Closing the Test-and-Repair Loop for Competitive Code Generation**.<br>
 Lingxiao Tang, Muyang Ye, [**Zhaoyang Chu**](https://zhaoyang-chu.github.io/), Xiaoxue Ren, Zhongxin Liu, Lingfeng Bao†, He Ye.<br>
-Preprint.<br>
+[**ICSE 2027**](https://conf.researchr.org/home/icse-2027). *The 49th IEEE/ACM International Conference on Software Engineering*.<br>
 <a href="https://arxiv.org/abs/2604.05560"><img src="https://img.shields.io/badge/arXiv-2604.05560-A42C25?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv" style="vertical-align:middle;height:24px!important;width:auto"></a> <a href="https://scholar.google.com/citations?user=HYu3DyEAAAAJ"><img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=googlescholar&logoColor=white&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FZhaoyang-Chu%2FZhaoyang-Chu.github.io%40google-scholar-stats%2Fgs_data.json&query=%24.publications%5B%27HYu3DyEAAAAJ%3AeQOLeE2rZwMC%27%5D.num_citations&label=Citations&color=4285F4" alt="Citations" style="vertical-align:middle;height:24px!important;width:auto"></a>
 
 </div>
