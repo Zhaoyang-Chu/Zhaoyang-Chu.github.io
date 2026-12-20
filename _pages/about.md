@@ -43,9 +43,9 @@ For more details about my academic background, please see my [**CV**](../assets/
 
 # 🔥 News
 
-- *2026.12*: &nbsp;🎉 [OpenRUA](https://openrua.sh/), where off-the-shelf coding agents serve as zero-shot visuomotor policies through native ROS 2, was accepted to **ICLR 2027** ([OpenReview](https://openreview.net/forum?id=734ct7UEaP)).
+- *2026.12*: &nbsp;🎉 [OpenRUA](https://openrua.sh/), where off-the-shelf coding agents serve as zero-shot visuomotor policies through native ROS 2, was accepted to **ICLR 2027**.
 - *2026.12*: &nbsp;🎉 [FixAudit](https://arxiv.org/abs/2604.05560), an iterative test-and-repair framework for competitive code generation, was accepted to **ICSE 2027**.
-- *2026.12*: &nbsp;🤗 The [TerminalWorld dataset](https://huggingface.co/datasets/terminalworld/TerminalWorld) exceeded **50k downloads** on Hugging Face!
+- *2026.12*: &nbsp;🤗 The [TerminalWorld dataset](https://huggingface.co/datasets/terminalworld/TerminalWorld) exceeded **60k downloads** on Hugging Face!
 - *2026.12*: &nbsp;🚀 Released [TerminalWorld Multimodal](https://terminalworld.ai/multimodal): evaluating multimodal agents through rendered terminal screens, keystrokes, and mouse input across 365 TUI tasks.
 - *2026.10*: &nbsp;🚀 Released [OpenRUA](https://openrua.sh/): off-the-shelf coding agents serve as zero-shot visuomotor policies through terminal access to ROS 2.
 - *2026.09*: &nbsp;🎉 [TerminalWorld](https://arxiv.org/abs/2605.22535), a benchmark of real-world terminal tasks reverse-engineered from in-the-wild terminal recordings, was accepted to **NeurIPS 2026**.
