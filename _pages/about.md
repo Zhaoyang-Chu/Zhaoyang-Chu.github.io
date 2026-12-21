@@ -45,6 +45,7 @@ For more details about my academic background, please see my [**CV**](../assets/
 
 - *2026.12*: &nbsp;🎉 [OpenRUA](https://openrua.sh/), where off-the-shelf coding agents serve as zero-shot visuomotor policies through native ROS 2, was accepted to **ICLR 2027**.
 - *2026.12*: &nbsp;🎉 [FixAudit](https://arxiv.org/abs/2604.05560), an iterative test-and-repair framework for competitive code generation, was accepted to **ICSE 2027**.
+- *2026.12*: &nbsp;🚀 Released [SciProgramBench](https://arxiv.org/abs/2612.26678): evaluating coding agents on rebuilding 25 real scientific software products from scratch.
 - *2026.12*: &nbsp;🤗 The [TerminalWorld dataset](https://huggingface.co/datasets/terminalworld/TerminalWorld) exceeded **60k downloads** on Hugging Face!
 - *2026.12*: &nbsp;🚀 Released [TerminalWorld Multimodal](https://terminalworld.ai/multimodal): evaluating multimodal agents through rendered terminal screens, keystrokes, and mouse input across 365 TUI tasks.
 - *2026.10*: &nbsp;🚀 Released [OpenRUA](https://openrua.sh/): off-the-shelf coding agents serve as zero-shot visuomotor policies through terminal access to ROS 2.
@@ -127,6 +128,18 @@ Preprint.<br>
 Yue Pan\*, Zimin Chen\*, Siyu Lu, [**Zhaoyang Chu**](https://zhaoyang-chu.github.io/), Xiang Li, Han Li, Yang Feng, Claire Le Goues, Federica Sarro, Martin Monperrus, He Ye†.<br>
 Preprint.<br>
 <a href="https://arxiv.org/abs/2507.19942"><img src="https://img.shields.io/badge/arXiv-2507.19942-A42C25?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv" style="vertical-align:middle;height:24px!important;width:auto"></a> <a href="https://github.com/EuniAI/Prometheus"><img src="https://img.shields.io/github/stars/EuniAI/Prometheus?style=for-the-badge&logo=github&label=GitHub&color=black" alt="GitHub" style="vertical-align:middle;height:24px!important;width:auto"></a> <a href="https://scholar.google.com/citations?user=HYu3DyEAAAAJ"><img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=googlescholar&logoColor=white&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FZhaoyang-Chu%2FZhaoyang-Chu.github.io%40google-scholar-stats%2Fgs_data.json&query=%24.publications%5B%27HYu3DyEAAAAJ%3AW7OEmFMy1HYC%27%5D.num_citations&label=Citations&color=4285F4" alt="Citations" style="vertical-align:middle;height:24px!important;width:auto"></a>
+
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/SciProgramBench.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?**<br>
+Yuyang Wu\*, Qiyao Xue\*, [**Zhaoyang Chu**](https://zhaoyang-chu.github.io/)\*, Yueqi Song, Yue Huang, Xujian Wang, Weichen Liu, Guanxing Lu, Filipp Nikitin, Runtian Gao, Sihan Chen, Yuhsiang Wang, Shaoning Hsu, Jingping Nie, Xiangliang Zhang†, Graham Neubig†, Olexandr Isayev†.<br>
+Preprint.<br>
+<a href="https://arxiv.org/abs/2612.26678"><img src="https://img.shields.io/badge/arXiv-2612.26678-A42C25?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv" style="vertical-align:middle;height:24px!important;width:auto"></a>
 
 </div>
 </div>
